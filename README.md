@@ -1,6 +1,5 @@
 # cxl-llm
 
-This reporistory is the 
 
 ## Microbenchmarks 
 
@@ -8,6 +7,7 @@ This reporistory is the
 
 #### Install Intel MLC:
 
+Please refer to the offical document.
 
 #### Install MSR tools:
 
@@ -28,17 +28,12 @@ Note:
 
 #### Install AMD uPerf
 
+Please refer to the offical document.
+
 #### Prepare CUDA environments
 
-```bash
-```
+Please refer to the offical document.
 
-### Setup environment
-
-```bash
-# Disable hyperthreading
-# Disable boost
-```
 
 ### Memory Baseline Performance
 
