@@ -1,0 +1,68 @@
+# Source Node: 2
+# Destination Node: 0
+# Warmup Iterations: 3
+# Measurement Iterations: 10
+# Minimum Buffer Size Shift: 12
+# Maximum Buffer Size Shift: 31
+# Debug Mode: Disabled
+4096
+Buffer size: 4.00 KiB bytes, Bandwidths: 1.94627 GB/s 2.31194 GB/s 2.35475 GB/s 2.32603 GB/s 2.23082 GB/s 2.23082 GB/s 2.49327 GB/s 2.41437 GB/s 1.89786 GB/s 2.20375 GB/s 
+8192
+Buffer size: 8.00 KiB bytes, Bandwidths: 2.92314 GB/s 3.19222 GB/s 2.88992 GB/s 3.0396 GB/s 3.07637 GB/s 3.24655 GB/s 2.8257 GB/s 3.0037 GB/s 2.95598 GB/s 2.85745 GB/s 
+16384
+Buffer size: 16.00 KiB bytes, Bandwidths: 3.36097 GB/s 2.88446 GB/s 3.1077 GB/s 3.49171 GB/s 3.47581 GB/s 3.19891 GB/s 3.17231 GB/s 3.54032 GB/s 3.23966 GB/s 3.21915 GB/s 
+32768
+Buffer size: 32.00 KiB bytes, Bandwidths: 3.902 GB/s 3.63261 GB/s 4.10735 GB/s 3.78161 GB/s 3.91753 GB/s 3.65918 GB/s 3.9025 GB/s 3.99445 GB/s 3.93775 GB/s 3.93268 GB/s 
+65536
+Buffer size: 64.00 KiB bytes, Bandwidths: 4.26521 GB/s 4.13517 GB/s 4.03378 GB/s 4.3226 GB/s 4.1546 GB/s 4.19169 GB/s 3.99706 GB/s 4.43892 GB/s 4.1891 GB/s 4.28919 GB/s 
+131072
+Buffer size: 128.00 KiB bytes, Bandwidths: 4.56167 GB/s 4.4083 GB/s 4.39402 GB/s 4.41149 GB/s 4.41165 GB/s 4.50095 GB/s 4.58394 GB/s 4.28302 GB/s 4.60278 GB/s 4.37999 GB/s 
+262144
+Buffer size: 256.00 KiB bytes, Bandwidths: 4.55733 GB/s 4.47136 GB/s 4.51435 GB/s 4.58471 GB/s 4.58902 GB/s 4.59334 GB/s 4.59239 GB/s 4.36339 GB/s 4.50685 GB/s 4.62896 GB/s 
+524288
+Buffer size: 512.00 KiB bytes, Bandwidths: 4.56154 GB/s 4.58256 GB/s 4.60326 GB/s 4.45423 GB/s 4.49768 GB/s 4.67823 GB/s 4.45341 GB/s 4.68452 GB/s 4.54456 GB/s 4.57526 GB/s 
+1048576
+Buffer size: 1.00 MiB bytes, Bandwidths: 4.474 GB/s 4.34344 GB/s 4.40081 GB/s 4.50558 GB/s 4.41893 GB/s 4.41215 GB/s 4.49356 GB/s 4.43257 GB/s 4.1727 GB/s 4.4948 GB/s 
+2097152
+Buffer size: 2.00 MiB bytes, Bandwidths: 4.24749 GB/s 4.36784 GB/s 4.1115 GB/s 4.36677 GB/s 4.29531 GB/s 4.36374 GB/s 4.33951 GB/s 4.30716 GB/s 4.3615 GB/s 4.29636 GB/s 
+4194304
+Buffer size: 4.00 MiB bytes, Bandwidths: 4.07045 GB/s 4.10738 GB/s 4.07164 GB/s 4.07134 GB/s 4.05738 GB/s 4.15793 GB/s 4.08997 GB/s 4.03179 GB/s 4.06773 GB/s 4.13775 GB/s 
+8388608
+Buffer size: 8.00 MiB bytes, Bandwidths: 3.72468 GB/s 3.80312 GB/s 3.76349 GB/s 3.77571 GB/s 3.74374 GB/s 3.66444 GB/s 3.75802 GB/s 3.74284 GB/s 3.74882 GB/s 3.79125 GB/s 
+16777216
+Buffer size: 16.00 MiB bytes, Bandwidths: 3.53892 GB/s 3.50811 GB/s 3.54793 GB/s 3.53993 GB/s 3.48895 GB/s 3.54889 GB/s 3.52274 GB/s 3.52657 GB/s 3.51505 GB/s 3.5369 GB/s 
+33554432
+Buffer size: 32.00 MiB bytes, Bandwidths: 4.38425 GB/s 4.37765 GB/s 4.39834 GB/s 4.3902 GB/s 4.39463 GB/s 4.39211 GB/s 4.38752 GB/s 4.39407 GB/s 4.39435 GB/s 4.39303 GB/s 
+67108864
+Buffer size: 64.00 MiB bytes, Bandwidths: 4.50031 GB/s 4.5051 GB/s 4.49394 GB/s 4.49761 GB/s 4.49479 GB/s 4.51746 GB/s 4.65117 GB/s 4.65671 GB/s 4.67466 GB/s 4.64887 GB/s 
+134217728
+Buffer size: 128.00 MiB bytes, Bandwidths: 4.63144 GB/s 4.63638 GB/s 4.64757 GB/s 4.62047 GB/s 4.64452 GB/s 4.63079 GB/s 4.64247 GB/s 4.61274 GB/s 4.63633 GB/s 4.61914 GB/s 
+268435456
+Buffer size: 256.00 MiB bytes, Bandwidths: 4.70118 GB/s 4.71323 GB/s 4.7104 GB/s 4.71887 GB/s 4.71419 GB/s 4.6968 GB/s 4.71335 GB/s 4.70706 GB/s 4.69518 GB/s 4.68933 GB/s 
+536870912
+Buffer size: 512.00 MiB bytes, Bandwidths: 5.09169 GB/s 5.09641 GB/s 5.09121 GB/s 5.10161 GB/s 5.10121 GB/s 5.09425 GB/s 5.08644 GB/s 5.08701 GB/s 5.09124 GB/s 5.09838 GB/s 
+1073741824
+Buffer size: 1.00 GiB bytes, Bandwidths: 5.11133 GB/s 5.1204 GB/s 5.11868 GB/s 5.11192 GB/s 5.11911 GB/s 5.11757 GB/s 5.09955 GB/s 5.1219 GB/s 5.11516 GB/s 5.11424 GB/s 
+2147483648
+Buffer size: 2.00 GiB bytes, Bandwidths: 5.12779 GB/s 5.12751 GB/s 5.12278 GB/s 5.12939 GB/s 5.12874 GB/s 5.1227 GB/s 5.1268 GB/s 5.13129 GB/s 5.12535 GB/s 5.12862 GB/s 
+Results
+Buffer size: 4.00 KiB bytes, Average Bandwidth: 2.24099 GB/s, Stddev: 0.180305 GB/s
+Buffer size: 8.00 KiB bytes, Average Bandwidth: 3.00106 GB/s, Stddev: 0.132589 GB/s
+Buffer size: 16.00 KiB bytes, Average Bandwidth: 3.2691 GB/s, Stddev: 0.191296 GB/s
+Buffer size: 32.00 KiB bytes, Average Bandwidth: 3.87677 GB/s, Stddev: 0.138864 GB/s
+Buffer size: 64.00 KiB bytes, Average Bandwidth: 4.20173 GB/s, Stddev: 0.126315 GB/s
+Buffer size: 128.00 KiB bytes, Average Bandwidth: 4.45378 GB/s, Stddev: 0.0983948 GB/s
+Buffer size: 256.00 KiB bytes, Average Bandwidth: 4.54017 GB/s, Stddev: 0.0747426 GB/s
+Buffer size: 512.00 KiB bytes, Average Bandwidth: 4.56353 GB/s, Stddev: 0.0765806 GB/s
+Buffer size: 1.00 MiB bytes, Average Bandwidth: 4.41486 GB/s, Stddev: 0.094121 GB/s
+Buffer size: 2.00 MiB bytes, Average Bandwidth: 4.30572 GB/s, Stddev: 0.0751777 GB/s
+Buffer size: 4.00 MiB bytes, Average Bandwidth: 4.08633 GB/s, Stddev: 0.036163 GB/s
+Buffer size: 8.00 MiB bytes, Average Bandwidth: 3.75161 GB/s, Stddev: 0.0366855 GB/s
+Buffer size: 16.00 MiB bytes, Average Bandwidth: 3.5274 GB/s, Stddev: 0.0181347 GB/s
+Buffer size: 32.00 MiB bytes, Average Bandwidth: 4.39061 GB/s, Stddev: 0.00572992 GB/s
+Buffer size: 64.00 MiB bytes, Average Bandwidth: 4.56406 GB/s, Stddev: 0.0770985 GB/s
+Buffer size: 128.00 MiB bytes, Average Bandwidth: 4.63218 GB/s, Stddev: 0.0110338 GB/s
+Buffer size: 256.00 MiB bytes, Average Bandwidth: 4.70596 GB/s, Stddev: 0.00928609 GB/s
+Buffer size: 512.00 MiB bytes, Average Bandwidth: 5.09395 GB/s, Stddev: 0.00511591 GB/s
+Buffer size: 1.00 GiB bytes, Average Bandwidth: 5.11498 GB/s, Stddev: 0.00613137 GB/s
+Buffer size: 2.00 GiB bytes, Average Bandwidth: 5.1271 GB/s, Stddev: 0.0026375 GB/s
